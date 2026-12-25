@@ -199,122 +199,132 @@
 
   <div class="page-badge">Legal Document</div>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: March 2026 &nbsp;·&nbsp; Effective immediately</p>
+  <p class="meta">Last updated: December 2026</p>
   <div class="gold-rule"></div>
 
   <div class="highlight-box">
-    This Privacy Policy explains how Maneeman ("the App", "we", "our") collects, uses, and protects your information when you use our Daily Dalali Manager application. By using Maneeman, you agree to the practices described in this policy.
+    <strong>In short:</strong> your register stays with you. Maneeman keeps your bills, buyers, sellers and amounts on your own phone or computer, and backs them up only to your own Google Drive, which we cannot open. What reaches us is your Google name and email address, a list of the devices you use Maneeman on and, from phones, short records of when the app is opened or hits an error.
   </div>
 
   <!-- 1 -->
   <div class="policy-section">
-    <h2>Information We Collect</h2>
-    <p>Maneeman is designed as a <strong>local-first, offline application</strong>. We collect minimal information necessary to provide the service.</p>
-    <p><strong>Information you provide directly:</strong></p>
+    <h2>What Stays With You</h2>
+    <p>Everything you enter in Maneeman is saved on your own device:</p>
     <ul>
-      <li>Broker profile name and contact details</li>
-      <li>Buyer and seller names, codes, and addresses</li>
-      <li>Trade entry data including items, quantities, rates, and brokerage amounts</li>
-      <li>Place and item group names</li>
+      <li>Your business details, with any phone number, address, PAN, GST number or bank details you add for your bills</li>
+      <li>Your buyers and sellers: names, codes, places, addresses and mobile numbers</li>
+      <li>Your items, places and groups</li>
+      <li>Every bill, with its bags, weights, rates, differences and brokerage</li>
+      <li>Your profile photo, if you add one</li>
     </ul>
-    <p><strong>Information collected automatically:</strong></p>
-    <ul>
-      <li>Device ID (used solely for subscription verification)</li>
-      <li>App version and basic crash/error logs for debugging</li>
-    </ul>
+    <p>The app does not send us any of this, apart from the rare case described under What Reaches Us.</p>
   </div>
 
   <!-- 2 -->
   <div class="policy-section">
-    <h2>How We Use Your Information</h2>
-    <p>Your data is used exclusively to provide the Maneeman service:</p>
+    <h2>What Reaches Us</h2>
+    <p>To check your subscription and to keep the app working, we receive:</p>
     <ul>
-      <li>To store and display your daily trade entries and brokerage records</li>
-      <li>To generate reports such as buyer brokerage, seller brokerage and financial year summaries</li>
-      <li>To verify your subscription status using your device ID</li>
-      <li>To enable cloud backup and restore functionality via Google Drive</li>
+      <li><strong>Your Google sign-in:</strong> your name, your email address, a link to your Google profile picture, and the account ID Google's sign-in service creates for you</li>
+      <li><strong>Your devices:</strong> for each phone or computer you use, its type, its name, an ID for it, when it was added, and when it last opened Maneeman</li>
+      <li><strong>When you open Maneeman, on phones only:</strong> the time, the phone's model and software versions, its language, region and time zone, its mobile operator, the kind of internet connection and a random ID, so that we know how often the app runs without a crash</li>
+      <li><strong>When Maneeman crashes or hits an error, on phones only:</strong> a report of what went wrong and where in the app, the same details about the phone, and its state at that moment, such as free memory and battery. What you entered is taken out before a report is sent. In rare cases a file name may remain, and it can include a buyer's or seller's name</li>
     </ul>
+    <p>The last two do not carry your name, email address or account ID.</p>
+    <p>We also keep your subscription's status and end date, and what you tell us if you call, message or email us.</p>
+    <p>For security, Google's sign-in service records the internet address you sign in from and keeps it for a few weeks. It may work out your general area from it.</p>
     <div class="highlight-box">
-      We do <strong>not</strong> use your data for advertising, analytics, or any purpose other than providing the Maneeman service to you.
+      There are <strong>no ads and no tracking</strong> in Maneeman. We use what reaches us only to check your subscription, to help you when you contact us, and to fix faults. We do not sell it.
     </div>
   </div>
 
   <!-- 3 -->
   <div class="policy-section">
-    <h2>Data Storage & Security</h2>
-    <p>All your business data is stored <strong>locally on your device</strong> in an encrypted SQLite database. Your data does not leave your device unless you explicitly choose to back it up.</p>
-    <ul>
-      <li>Local database is stored in your device's private app storage</li>
-      <li>Cloud backups are stored in <strong>your own Google Drive account</strong> — we do not have access to your Google Drive data</li>
-      <li>You can export your raw SQLite database file at any time from Settings</li>
-      <li>Deleting the app removes all local data from your device</li>
-    </ul>
+    <h2>Who Else Handles It</h2>
+    <p>What the app sends us is stored in Firebase, a Google service that works for us. Google may store it on servers outside India, and keeps sign-in records in the United States. Its <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase privacy page</a> explains how it is protected.</p>
+    <p>We give it to no one else, unless the law requires us to.</p>
   </div>
 
   <!-- 4 -->
   <div class="policy-section">
-    <h2>Google Drive Integration</h2>
-    <p>Maneeman uses Google Drive for optional cloud backups. When you use this feature:</p>
+    <h2>Backups to Your Google Drive</h2>
+    <p>When you sign in, Google asks you to let Maneeman save files in your Google Drive. After that:</p>
     <ul>
-      <li>We request permission to create and read files in a dedicated Maneeman folder in your Google Drive</li>
-      <li>We only access files created by Maneeman — we cannot access any other files in your Drive</li>
-      <li>Your Google credentials are managed entirely by Google — we never store your Google password or tokens</li>
-      <li>You can revoke Drive access at any time from your Google Account settings</li>
+      <li>Maneeman backs up by itself when your register has changed, and whenever you tap <strong>Backup Now</strong></li>
+      <li>A backup holds your register, your business details and your profile photo, with a note of the device and the Google account it came from. It is saved in a folder named Maneeman in your own Drive, with dated copies for the last 7 days it backed up</li>
+      <li>When you sign in on a new device, Maneeman brings back your latest backup by itself</li>
+      <li>Maneeman can open only the files it saved there. It cannot see anything else in your Drive</li>
+      <li>We cannot open your Drive, so we cannot see your backups</li>
+      <li>We never see your Google password. Your sign-in is kept on your own device, so that you stay signed in</li>
+      <li>You can remove Maneeman's access in your Google Account at any time, and delete the Maneeman folder from your Drive</li>
     </ul>
     <p>Our use of Google APIs complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
   </div>
 
   <!-- 5 -->
   <div class="policy-section">
-    <h2>Data Sharing</h2>
-    <p>We do <strong>not</strong> sell, trade, rent, or share your personal information with third parties, except:</p>
+    <h2>How It Is Protected</h2>
     <ul>
-      <li><strong>Google Drive</strong> — only when you initiate a backup (your own account)</li>
-      <li><strong>Legal requirements</strong> — if required by applicable law or legal process</li>
+      <li>On a phone, your register sits in Maneeman's private storage, which other apps cannot open</li>
+      <li>On a Windows computer, your register and your saved Google sign-in are ordinary files under your Windows account, so keep a password on the computer</li>
+      <li>Everything that goes to Google travels over an encrypted connection</li>
+      <li>App Lock asks for your face, fingerprint or passcode. Your device does the checking and tells Maneeman only whether it passed</li>
+      <li>Maneeman does not add a password of its own to the register, its copies or the backups, so keep a screen lock on your phone and a strong password on your Google account</li>
     </ul>
-    <p>We have no advertising partners, analytics providers, or data brokers with access to your information.</p>
   </div>
 
   <!-- 6 -->
   <div class="policy-section">
-    <h2>Subscription & Payments</h2>
-    <p>Maneeman uses a one-time onboarding fee and annual subscription model. Regarding payments:</p>
+    <h2>Copies Outside the Register</h2>
     <ul>
-      <li>Payments are handled directly — we do not store credit card or bank account details</li>
-      <li>Your device ID is used to verify subscription status locally</li>
-      <li>Subscription status is verified against our secure server using only your device ID</li>
+      <li>Reports and exports are ordinary files. They go where you share, save or print them, and sharing one also keeps a copy on your device. On some Android phones, copies of reports go to your Downloads folder and stay there after you delete Maneeman. Every other copy on a phone is in Maneeman's own folder and is deleted with it</li>
+      <li>Maneeman keeps safety copies of your register on your device, for example before a restore</li>
+      <li>Maneeman keeps a log on your device to help find faults. It leaves your device only when you share it from Settings. It can contain details from your register and your email address, so send it only to someone you trust</li>
+      <li>On an iPhone, the Files app shows all of these, so anyone who can open your phone can open them</li>
+      <li>If your phone or computer makes its own backups, to iCloud, Google or OneDrive, they may include Maneeman's files. Your device's settings control that</li>
     </ul>
   </div>
 
   <!-- 7 -->
   <div class="policy-section">
-    <h2>Your Rights</h2>
-    <p>You have full control over your data:</p>
+    <h2>How Long It Is Kept</h2>
     <ul>
-      <li><strong>Access:</strong> All your data is visible within the app at all times</li>
-      <li><strong>Export:</strong> Export your complete database as a .sqlite file from Settings</li>
-      <li><strong>Delete:</strong> Uninstalling the app permanently removes all local data</li>
-      <li><strong>Backup control:</strong> You choose when and whether to back up to Google Drive</li>
+      <li><strong>Your register:</strong> until you delete it. Deleting Maneeman from a phone deletes the register there, with its safety copies and any reports kept in Maneeman's own folder. On a Windows computer the files stay until you delete them. Backups stay in your Drive until you delete them</li>
+      <li><strong>What we hold about you:</strong> until you ask us to delete it</li>
+      <li><strong>Records from phones:</strong> Google deletes crash reports after 90 days. Crash reports and app starts are not filed under your account, so deleting your account does not remove them</li>
     </ul>
   </div>
 
   <!-- 8 -->
   <div class="policy-section">
-    <h2>Children's Privacy</h2>
-    <p>Maneeman is a professional business application intended for adults. We do not knowingly collect information from anyone under 18 years of age.</p>
+    <h2>Your Choices</h2>
+    <ul>
+      <li>See and change everything in your register, and export all of it as a file from Settings, while your subscription is active. Maneeman needs to go online at least once in 7 days to check this</li>
+      <li>Ask us what we hold about you, or ask us to correct it</li>
+      <li>Ask us to delete your account</li>
+    </ul>
+    <div class="highlight-box">
+      <strong>To delete your account:</strong> first export your register and share it, with any reports you need, to somewhere outside Maneeman. Next, delete Maneeman from all your devices, because opening it again would send us the same details. Then write to <a href="mailto:maneeman04@gmail.com">maneeman04@gmail.com</a> from the email address you sign in with. We will delete your account, its subscription details and its list of devices within 30 days. Google can take up to 180 days more to clear sign-in records from its own backups. Maneeman will not open with that account afterwards. Your Drive backups stay yours.
+    </div>
   </div>
 
   <!-- 9 -->
   <div class="policy-section">
+    <h2>Children's Privacy</h2>
+    <p>Maneeman is a business app for adults. We do not knowingly collect information from anyone under 18 years of age.</p>
+  </div>
+
+  <!-- 10 -->
+  <div class="policy-section">
     <h2>Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    <p>If this policy changes, the new version will be on this page, with a new date at the top.</p>
   </div>
 
   <!-- Contact -->
   <div class="contact-card">
     <h3>Questions about your privacy?</h3>
     <p>We're happy to answer any questions about how your data is handled.</p>
-    <a href="mailto:maneeman@gmail.com">maneeman04@gmail.com</a>
+    <a href="mailto:maneeman04@gmail.com">maneeman04@gmail.com</a>
   </div>
 
 </div>
